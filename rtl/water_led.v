@@ -4,6 +4,8 @@ module water_led(
     output reg  [3:0]  led=4'b0001      //always语句赋值就不是wire类型 []矢量写法
 );
 
+
+
 localparam CNT_IS_MAX=26'd50_000_000;   //定义一个1s计数器:50_000_000,需要26个位宽
 
 reg [25:0] cnt_1s;                      //寄存器cnt_1s的位宽是26位
